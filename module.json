@@ -1,0 +1,30 @@
+{
+  "id": "fvtt-2d-dice",
+  "title": "2D 剧场掷骰 (2D Cinema Dice)",
+  "description": "为 Foundry VTT v14 打造的沉浸式 2D 动画掷骰插件：内置「都市黑金徽章」与「暗金羊皮纸」双主题，支持舞台横幅与角落 HUD 浮窗双模式，零延迟出目并针对 D&D 5e 优劣势、大成功与大失败深度特化。",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14.371",
+    "maximum": "14"
+  },
+  "esmodules": [
+    "scripts/main.mjs"
+  ],
+  "styles": [
+    "styles/dice-2d.css"
+  ],
+  "languages": [
+    {
+      "lang": "cn",
+      "name": "简体中文",
+      "path": "lang/cn.json"
+    },
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    }
+  ],
+  "socket": true
+}

@@ -1,0 +1,97 @@
+{
+  "DICE2D": {
+    "Title": "2D Cinema Dice",
+    "Choices": {
+      "CityNoir": "City Noir",
+      "ArcaneParchment": "Arcane Parchment",
+      "WorldDefault": "World Default",
+      "StageMode": "Stage Banner",
+      "CompactMode": "Compact HUD",
+      "SpeedFast": "Fast",
+      "SpeedNormal": "Normal",
+      "SpeedDramatic": "Dramatic",
+      "BlindMystery": "Mystery Seal",
+      "BlindHidden": "Hidden"
+    },
+    "Settings": {
+      "worldTheme": {
+        "Name": "World default theme",
+        "Hint": "Choose the default visual theme for all players."
+      },
+      "enabled": {
+        "Name": "Enable 2D dice",
+        "Hint": "Play dice animation on this client."
+      },
+      "theme": {
+        "Name": "Personal theme",
+        "Hint": "Follow the world setting or choose your own theme."
+      },
+      "displayMode": {
+        "Name": "Display mode",
+        "Hint": "Stage banner or corner HUD."
+      },
+      "animationSpeed": {
+        "Name": "Animation speed",
+        "Hint": "Adjust the entrance and cycling pace."
+      },
+      "holdDuration": {
+        "Name": "Result hold duration",
+        "Hint": "Milliseconds to keep the final result visible."
+      },
+      "soundEnabled": {
+        "Name": "Enable sound",
+        "Hint": "Play synthesized dice sounds."
+      },
+      "soundVolume": {
+        "Name": "Sound volume",
+        "Hint": "Adjust the dice sound volume."
+      },
+      "blindRollMode": {
+        "Name": "Blind roll mode",
+        "Hint": "Show a mystery seal to the author or hide it."
+      },
+      "showChatReplayButton": {
+        "Name": "Chat replay button",
+        "Hint": "Show replay on visible dice messages."
+      },
+      "clickThrough": {
+        "Name": "Click through",
+        "Hint": "Let clicks pass through the animation; otherwise click to skip."
+      }
+    },
+    "Studio": {
+      "Title": "2D Cinema Dice Studio",
+      "Open": "Open Live Studio",
+      "Hint": "Preview themes and configure dice animation.",
+      "Description": "Tune the look and feel of dice on this client.",
+      "Appearance": "Appearance",
+      "Behavior": "Behavior",
+      "LivePreview": "Live Preview Stage",
+      "PreviewHint": "Preview uses the current form values before saving.",
+      "PreviewNormal": "Normal · d20 + 5",
+      "PreviewAdvCrit": "Advantage · Critical",
+      "PreviewDisadvFumble": "Disadvantage · Fumble",
+      "PreviewPool": "Mixed Dice Pool",
+      "PreviewD100": "Percentile · d100",
+      "PreviewSpeaker": "Preview Adventurer",
+      "PreviewFlavor": "The dice decide",
+      "Save": "Save Settings",
+      "Reset": "Reset Defaults",
+      "Saved": "2D dice settings saved.",
+      "ResetDone": "2D dice settings reset."
+    },
+    "Stage": {
+      "Roll": "Dice Roll",
+      "Advantage": "ADVANTAGE",
+      "Disadvantage": "DISADVANTAGE",
+      "Critical": "CRITICAL",
+      "Fumble": "FUMBLE",
+      "Mystery": "BLIND ROLL",
+      "OverflowMore": "+{count} more"
+    },
+    "Chat": {
+      "Replay": "Replay 2D dice",
+      "ReplayAria": "Replay this dice roll animation"
+    }
+  }
+}

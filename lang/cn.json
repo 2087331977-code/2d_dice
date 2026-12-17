@@ -1,0 +1,97 @@
+{
+  "DICE2D": {
+    "Title": "2D 剧场掷骰",
+    "Choices": {
+      "CityNoir": "都市黑金徽章",
+      "ArcaneParchment": "暗金羊皮纸",
+      "WorldDefault": "跟随世界默认",
+      "StageMode": "舞台横幅",
+      "CompactMode": "角落浮窗",
+      "SpeedFast": "快速",
+      "SpeedNormal": "标准",
+      "SpeedDramatic": "戏剧化",
+      "BlindMystery": "暗骰密印",
+      "BlindHidden": "完全隐藏"
+    },
+    "Settings": {
+      "worldTheme": {
+        "Name": "世界默认主题",
+        "Hint": "选择所有玩家默认使用的视觉主题。"
+      },
+      "enabled": {
+        "Name": "启用 2D 掷骰",
+        "Hint": "在此客户端播放掷骰动画。"
+      },
+      "theme": {
+        "Name": "个人主题",
+        "Hint": "跟随世界设置或选择自己的主题。"
+      },
+      "displayMode": {
+        "Name": "显示模式",
+        "Hint": "舞台横幅或角落浮窗。"
+      },
+      "animationSpeed": {
+        "Name": "动画速度",
+        "Hint": "调整出场与翻转节奏。"
+      },
+      "holdDuration": {
+        "Name": "结果停留时间",
+        "Hint": "结果停留的毫秒数。"
+      },
+      "soundEnabled": {
+        "Name": "启用音效",
+        "Hint": "播放程序合成的掷骰音效。"
+      },
+      "soundVolume": {
+        "Name": "音效音量",
+        "Hint": "调整掷骰音效音量。"
+      },
+      "blindRollMode": {
+        "Name": "暗骰模式",
+        "Hint": "对作者显示未知密印或完全隐藏。"
+      },
+      "showChatReplayButton": {
+        "Name": "聊天重播按钮",
+        "Hint": "在可见的掷骰消息上显示重播按钮。"
+      },
+      "clickThrough": {
+        "Name": "鼠标穿透",
+        "Hint": "允许鼠标点击穿过动画；关闭后可点击跳过。"
+      }
+    },
+    "Studio": {
+      "Title": "2D 剧场掷骰演练台",
+      "Open": "打开即时演练台",
+      "Hint": "预览主题并调整掷骰动画。",
+      "Description": "调整此客户端的掷骰外观与节奏。",
+      "Appearance": "视觉外观",
+      "Behavior": "播放行为",
+      "LivePreview": "即时演练台",
+      "PreviewHint": "演练会直接读取当前表单选择，无须先保存。",
+      "PreviewNormal": "普通 · d20 + 5",
+      "PreviewAdvCrit": "优势 · 大成功",
+      "PreviewDisadvFumble": "劣势 · 大失败",
+      "PreviewPool": "混合骰池",
+      "PreviewD100": "百分骰 · d100",
+      "PreviewSpeaker": "演练冒险者",
+      "PreviewFlavor": "命运交由骰子",
+      "Save": "保存设置",
+      "Reset": "恢复默认",
+      "Saved": "2D 掷骰设置已保存。",
+      "ResetDone": "2D 掷骰设置已恢复默认。"
+    },
+    "Stage": {
+      "Roll": "掷骰",
+      "Advantage": "优势",
+      "Disadvantage": "劣势",
+      "Critical": "大成功 · CRITICAL",
+      "Fumble": "大失败 · FUMBLE",
+      "Mystery": "暗骰密印",
+      "OverflowMore": "+{count} 枚"
+    },
+    "Chat": {
+      "Replay": "重播 2D 掷骰",
+      "ReplayAria": "重播这次掷骰动画"
+    }
+  }
+}
