@@ -1,0 +1,68 @@
+<div class="dice2d-studio-body">
+  <p class="dice2d-studio-intro">{{localize "DICE2D.Studio.Description"}}</p>
+  <section class="dice2d-studio-section">
+    <h2>{{localize "DICE2D.Studio.Appearance"}}</h2>
+    {{#if isGM}}
+    <div class="form-group">
+      <label for="dice2d-worldTheme">{{localize "DICE2D.Settings.worldTheme.Name"}}</label>
+      <select id="dice2d-worldTheme" name="worldTheme">
+        {{#each worldThemeOptions}}<option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}
+      </select>
+      <p class="hint">{{localize "DICE2D.Settings.worldTheme.Hint"}}</p>
+    </div>
+    {{/if}}
+    <div class="form-group">
+      <label for="dice2d-theme">{{localize "DICE2D.Settings.theme.Name"}}</label>
+      <select id="dice2d-theme" name="theme">
+        {{#each themeOptions}}<option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}
+      </select>
+      <p class="hint">{{localize "DICE2D.Settings.theme.Hint"}}</p>
+    </div>
+    <div class="form-group">
+      <label for="dice2d-displayMode">{{localize "DICE2D.Settings.displayMode.Name"}}</label>
+      <select id="dice2d-displayMode" name="displayMode">
+        {{#each modeOptions}}<option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}
+      </select>
+    </div>
+    <div class="form-group">
+      <label for="dice2d-animationSpeed">{{localize "DICE2D.Settings.animationSpeed.Name"}}</label>
+      <select id="dice2d-animationSpeed" name="animationSpeed">
+        {{#each speedOptions}}<option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}
+      </select>
+    </div>
+    <div class="form-group">
+      <label for="dice2d-holdDuration">{{localize "DICE2D.Settings.holdDuration.Name"}}</label>
+      <input id="dice2d-holdDuration" name="holdDuration" type="number" min="600" max="4000" step="200" value="{{settings.holdDuration}}">
+      <p class="hint">{{localize "DICE2D.Settings.holdDuration.Hint"}}</p>
+    </div>
+  </section>
+  <section class="dice2d-studio-section">
+    <h2>{{localize "DICE2D.Studio.Behavior"}}</h2>
+    <div class="form-group"><label for="dice2d-enabled">{{localize "DICE2D.Settings.enabled.Name"}}</label><input id="dice2d-enabled" name="enabled" type="checkbox" {{#if settings.enabled}}checked{{/if}}></div>
+    <div class="form-group"><label for="dice2d-soundEnabled">{{localize "DICE2D.Settings.soundEnabled.Name"}}</label><input id="dice2d-soundEnabled" name="soundEnabled" type="checkbox" {{#if settings.soundEnabled}}checked{{/if}}></div>
+    <div class="form-group"><label for="dice2d-soundVolume">{{localize "DICE2D.Settings.soundVolume.Name"}}</label><input id="dice2d-soundVolume" name="soundVolume" type="range" min="0" max="1" step="0.05" value="{{settings.soundVolume}}"></div>
+    <div class="form-group">
+      <label for="dice2d-blindRollMode">{{localize "DICE2D.Settings.blindRollMode.Name"}}</label>
+      <select id="dice2d-blindRollMode" name="blindRollMode">
+        {{#each blindOptions}}<option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}
+      </select>
+    </div>
+    <div class="form-group"><label for="dice2d-showChatReplayButton">{{localize "DICE2D.Settings.showChatReplayButton.Name"}}</label><input id="dice2d-showChatReplayButton" name="showChatReplayButton" type="checkbox" {{#if settings.showChatReplayButton}}checked{{/if}}></div>
+    <div class="form-group"><label for="dice2d-clickThrough">{{localize "DICE2D.Settings.clickThrough.Name"}}</label><input id="dice2d-clickThrough" name="clickThrough" type="checkbox" {{#if settings.clickThrough}}checked{{/if}}></div>
+  </section>
+  <section class="dice2d-studio-section dice2d-studio-preview">
+    <h2>{{localize "DICE2D.Studio.LivePreview"}}</h2>
+    <p class="hint">{{localize "DICE2D.Studio.PreviewHint"}}</p>
+    <div class="dice2d-studio-preview-grid">
+      <button type="button" data-action="previewNormal">{{localize "DICE2D.Studio.PreviewNormal"}}</button>
+      <button type="button" data-action="previewAdvCrit">{{localize "DICE2D.Studio.PreviewAdvCrit"}}</button>
+      <button type="button" data-action="previewDisadvFumble">{{localize "DICE2D.Studio.PreviewDisadvFumble"}}</button>
+      <button type="button" data-action="previewPool">{{localize "DICE2D.Studio.PreviewPool"}}</button>
+      <button type="button" data-action="previewD100">{{localize "DICE2D.Studio.PreviewD100"}}</button>
+    </div>
+  </section>
+  <footer class="dice2d-studio-footer">
+    <button type="button" data-action="resetDefaults">{{localize "DICE2D.Studio.Reset"}}</button>
+    <button type="submit">{{localize "DICE2D.Studio.Save"}}</button>
+  </footer>
+</div>

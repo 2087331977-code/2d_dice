@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" fill="none">
+  <defs>
+    <radialGradient id="cn-crit-g" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff4c8" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#e5b454" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#e5b454" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <circle cx="110" cy="110" r="88" stroke="url(#cn-crit-g)" stroke-width="2"/>
+  <circle cx="110" cy="110" r="68" stroke="#ffe599" stroke-width="1.4" stroke-dasharray="10 6" stroke-opacity="0.85"/>
+  <g stroke="#ffe28a" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.9">
+    <line x1="110" y1="8" x2="110" y2="38"/>
+    <line x1="110" y1="182" x2="110" y2="212"/>
+    <line x1="8" y1="110" x2="38" y2="110"/>
+    <line x1="182" y1="110" x2="212" y2="110"/>
+    <line x1="38" y1="38" x2="58" y2="58"/>
+    <line x1="162" y1="162" x2="182" y2="182"/>
+    <line x1="182" y1="38" x2="162" y2="58"/>
+    <line x1="58" y1="162" x2="38" y2="182"/>
+  </g>
+  <polygon points="110,16 115,28 110,34 105,28" fill="#fff2be"/>
+  <polygon points="110,204 115,192 110,186 105,192" fill="#fff2be"/>
+  <polygon points="16,110 28,105 34,110 28,115" fill="#fff2be"/>
+  <polygon points="204,110 192,105 186,110 192,115" fill="#fff2be"/>
+</svg>

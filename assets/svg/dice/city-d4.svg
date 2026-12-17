@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <defs>
+    <linearGradient id="cn-d4-bg" x1="20" y1="12" x2="100" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1b1f2c"/>
+      <stop offset="55%" stop-color="#0f121a"/>
+      <stop offset="100%" stop-color="#07080c"/>
+    </linearGradient>
+    <linearGradient id="cn-d4-gold" x1="15" y1="10" x2="105" y2="110" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fae4a8"/>
+      <stop offset="50%" stop-color="#c99b49"/>
+      <stop offset="100%" stop-color="#6b4d1d"/>
+    </linearGradient>
+    <radialGradient id="cn-d4-core" cx="50%" cy="62%" r="36%">
+      <stop offset="0%" stop-color="#202536" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#090b10" stop-opacity="0.98"/>
+    </radialGradient>
+  </defs>
+  <polygon points="60,8 110,98 10,98" fill="url(#cn-d4-bg)" stroke="url(#cn-d4-gold)" stroke-width="2.6" stroke-linejoin="miter"/>
+  <polygon points="60,16 101,93 19,93" stroke="url(#cn-d4-gold)" stroke-width="0.9" stroke-opacity="0.65"/>
+  <line x1="60" y1="16" x2="60" y2="93" stroke="#c99b49" stroke-width="0.8" stroke-opacity="0.45"/>
+  <line x1="60" y1="62" x2="19" y2="93" stroke="#c99b49" stroke-width="0.8" stroke-opacity="0.45"/>
+  <line x1="60" y1="62" x2="101" y2="93" stroke="#c99b49" stroke-width="0.8" stroke-opacity="0.45"/>
+  <polygon points="60,40 82,81 38,81" fill="url(#cn-d4-core)" stroke="url(#cn-d4-gold)" stroke-width="1.2" stroke-opacity="0.85"/>
+  <circle cx="60" cy="14" r="2.2" fill="#f7dea0"/>
+  <circle cx="17" cy="94" r="2.2" fill="#f7dea0"/>
+  <circle cx="103" cy="94" r="2.2" fill="#f7dea0"/>
+  <path d="M52,98 L60,106 L68,98" stroke="url(#cn-d4-gold)" stroke-width="1.4" fill="#0d0f16"/>
+</svg>

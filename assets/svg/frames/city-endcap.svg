@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 136" fill="none">
+  <defs>
+    <linearGradient id="cn-cap-gold" x1="0" y1="0" x2="72" y2="136" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fae4a8"/>
+      <stop offset="50%" stop-color="#c99b49"/>
+      <stop offset="100%" stop-color="#694b1c"/>
+    </linearGradient>
+    <linearGradient id="cn-cap-fill" x1="0" y1="68" x2="72" y2="68" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0a0c11" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#111520" stop-opacity="0.95"/>
+    </linearGradient>
+  </defs>
+  <polygon points="70,8 40,8 14,68 40,128 70,128" fill="url(#cn-cap-fill)" stroke="url(#cn-cap-gold)" stroke-width="2"/>
+  <polyline points="68,18 44,18 23,68 44,118 68,118" stroke="url(#cn-cap-gold)" stroke-width="1" stroke-opacity="0.7"/>
+  <polygon points="10,68 26,56 38,68 26,80" fill="#141824" stroke="url(#cn-cap-gold)" stroke-width="1.5"/>
+  <circle cx="26" cy="68" r="3" fill="#fae4a8"/>
+  <line x1="4" y1="68" x2="18" y2="68" stroke="#fae4a8" stroke-width="1.4"/>
+  <path d="M52,26 L64,26 M52,110 L64,110" stroke="#c99b49" stroke-width="1.2"/>
+</svg>

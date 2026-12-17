@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <defs>
+    <linearGradient id="ap-d12-bg" x1="12" y1="12" x2="108" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#372a1d"/>
+      <stop offset="55%" stop-color="#201710"/>
+      <stop offset="100%" stop-color="#110c08"/>
+    </linearGradient>
+    <linearGradient id="ap-d12-bronze" x1="10" y1="10" x2="110" y2="110" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f2d69b"/>
+      <stop offset="50%" stop-color="#9c6f2d"/>
+      <stop offset="100%" stop-color="#4b3110"/>
+    </linearGradient>
+    <radialGradient id="ap-d12-core" cx="50%" cy="50%" r="44%">
+      <stop offset="0%" stop-color="#2b2016"/>
+      <stop offset="100%" stop-color="#120d09"/>
+    </radialGradient>
+  </defs>
+  <polygon points="60,8 91,18 110,44 110,76 91,102 60,112 29,102 10,76 10,44 29,18" fill="url(#ap-d12-bg)" stroke="url(#ap-d12-bronze)" stroke-width="2.8" stroke-linejoin="round"/>
+  <polygon points="60,15 86,24 103,47 103,73 86,96 60,105 34,96 17,73 17,47 34,24" stroke="url(#ap-d12-bronze)" stroke-width="1" stroke-opacity="0.7"/>
+  <polygon points="60,26 92,49 80,87 40,87 28,49" fill="url(#ap-d12-core)" stroke="url(#ap-d12-bronze)" stroke-width="1.4"/>
+  <circle cx="60" cy="60" r="24" stroke="#d9b46d" stroke-width="0.85" stroke-dasharray="3 5" stroke-opacity="0.65"/>
+  <circle cx="60" cy="18" r="1.8" fill="#f0d59c"/>
+  <circle cx="60" cy="102" r="1.8" fill="#f0d59c"/>
+</svg>

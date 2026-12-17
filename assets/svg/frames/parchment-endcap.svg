@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 136" fill="none">
+  <defs>
+    <linearGradient id="ap-cap-gold" x1="0" y1="0" x2="72" y2="136" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f7dfa9"/>
+      <stop offset="50%" stop-color="#9c6f2d"/>
+      <stop offset="100%" stop-color="#4b3110"/>
+    </linearGradient>
+    <linearGradient id="ap-cap-fill" x1="0" y1="68" x2="72" y2="68" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#140e09" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#241a11" stop-opacity="0.95"/>
+    </linearGradient>
+  </defs>
+  <path d="M70,10 Q42,10 34,32 Q26,56 12,68 Q26,80 34,104 Q42,126 70,126 Z" fill="url(#ap-cap-fill)" stroke="url(#ap-cap-gold)" stroke-width="2.2"/>
+  <path d="M68,20 Q46,20 40,38 Q33,58 22,68 Q33,78 40,98 Q46,116 68,116" stroke="url(#ap-cap-gold)" stroke-width="1" stroke-opacity="0.72"/>
+  <circle cx="20" cy="68" r="6" fill="#211710" stroke="url(#ap-cap-gold)" stroke-width="1.5"/>
+  <circle cx="20" cy="68" r="2.2" fill="#f7dfa9"/>
+  <path d="M48,30 Q58,24 66,30 M48,106 Q58,112 66,106" stroke="#f0d59c" stroke-width="1.2" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <defs>
+    <radialGradient id="cn-d100-bg" cx="50%" cy="45%" r="52%">
+      <stop offset="0%" stop-color="#1d2232"/>
+      <stop offset="65%" stop-color="#0e1118"/>
+      <stop offset="100%" stop-color="#06070b"/>
+    </radialGradient>
+    <linearGradient id="cn-d100-gold" x1="10" y1="10" x2="110" y2="110" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fff0be"/>
+      <stop offset="50%" stop-color="#c99b49"/>
+      <stop offset="100%" stop-color="#694b1c"/>
+    </linearGradient>
+  </defs>
+  <circle cx="60" cy="60" r="52" fill="url(#cn-d100-bg)" stroke="url(#cn-d100-gold)" stroke-width="2.6"/>
+  <circle cx="60" cy="60" r="45" stroke="url(#cn-d100-gold)" stroke-width="0.95" stroke-opacity="0.72"/>
+  <circle cx="60" cy="60" r="38" stroke="#c99b49" stroke-width="3" stroke-dasharray="1.5 5.4" stroke-opacity="0.65"/>
+  <circle cx="60" cy="60" r="29" fill="#080a0f" stroke="url(#cn-d100-gold)" stroke-width="1.3"/>
+  <path d="M60,4 L64,12 L56,12 Z M60,116 L64,108 L56,108 Z M4,60 L12,56 L12,64 Z M116,60 L108,56 L108,64 Z" fill="#fae4a8"/>
+</svg>
