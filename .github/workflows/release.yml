@@ -1,0 +1,50 @@
+name: Build & Publish Foundry Module Release
+
+on:
+  push:
+    branches:
+      - main
+    paths-ignore:
+      - ".codex-tasks/**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release-publish
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Validate and build release zip
+        run: |
+          python tests/validate_module.py
+          python tools/package_release.py --verify
+
+      - name: Publish or update GitHub Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          VERSION=$(python -c 'import json; print(json.load(open("module.json", encoding="utf-8"))["version"])')
+          TAG="v${VERSION}"
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" dist/module.zip dist/module.json --clobber
+            gh release edit "$TAG" --latest
+          else
+            gh release create "$TAG" dist/module.zip dist/module.json \
+              --target "${{ github.sha }}" \
+              --title "2D 剧场掷骰 (2D Cinema Dice) ${TAG}" \
+              --generate-notes \
+              --latest
+          fi

@@ -3,3 +3,5 @@ dist/
 .DS_Store
 Thumbs.db
 __pycache__/
+.codex-tasks/
+2d_dice/

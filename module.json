@@ -26,5 +26,14 @@
       "path": "lang/en.json"
     }
   ],
-  "socket": true
+  "socket": true,
+  "authors": [
+    {
+      "name": "2087331977-code",
+      "url": "https://github.com/2087331977-code"
+    }
+  ],
+  "url": "https://github.com/2087331977-code/2d_dice",
+  "manifest": "https://raw.githubusercontent.com/2087331977-code/2d_dice/main/module.json",
+  "download": "https://github.com/2087331977-code/2d_dice/releases/latest/download/module.zip"
 }

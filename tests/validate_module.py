@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
-"""Static and optional behavioral validation for fvtt-2d-dice (Python 3.14)."""
+"""Static and optional behavioral validation for fvtt-2d-dice (Python 3.11+)."""
 from __future__ import annotations
 
+import ast
 import json
 import re
 import shutil
@@ -192,7 +193,27 @@ def main() -> None:
     check(manifest.get("socket") is True, "Socket must be enabled")
     for language in manifest.get("languages", []):
         check((ROOT / language["path"]).is_file(), f"Missing locale: {language['path']}")
-    print("PASS: Foundry v14 manifest")
+    check(isinstance(manifest.get("authors"), list) and bool(manifest["authors"]), "Missing authors")
+    check(isinstance(manifest.get("url"), str) and manifest["url"].startswith("https://github.com/"), "Invalid repository URL")
+    check(isinstance(manifest.get("manifest"), str) and manifest["manifest"].startswith("https://raw.githubusercontent.com/") and manifest["manifest"].endswith("/module.json"), "Invalid Manifest URL")
+    check(isinstance(manifest.get("download"), str) and manifest["download"].startswith("https://github.com/") and manifest["download"].endswith("/releases/latest/download/module.zip"), "Invalid download URL")
+    repo = manifest["url"].removeprefix("https://github.com/")
+    check(manifest["manifest"] == f"https://raw.githubusercontent.com/{repo}/main/module.json", "Manifest repository mismatch")
+    check(manifest["download"] == f"https://github.com/{repo}/releases/latest/download/module.zip", "Download repository mismatch")
+    workflow = ROOT / ".github/workflows/release.yml"
+    check(workflow.is_file(), "Missing release workflow")
+    workflow_text = workflow.read_text(encoding="utf-8")
+    for marker in ("contents: write", "package_release.py", "module.zip"):
+        check(marker in workflow_text, f"Release workflow missing {marker}")
+    packager = ROOT / "tools/package_release.py"
+    check(packager.is_file(), "Missing release packager")
+    ast.parse(packager.read_text(encoding="utf-8"), filename=str(packager))
+    for name, marker in (("tools/deploy.ps1", "package_release.py"), ("deploy.bat", "deploy.ps1")):
+        path = ROOT / name
+        check(path.is_file() and bool(path.read_text(encoding="utf-8").strip()), f"Missing deployment file: {name}")
+        check(marker in path.read_text(encoding="utf-8"), f"Deployment file missing {marker}: {name}")
+    print("PASS: Foundry v14 manifest and release metadata")
+    print("PASS: deployment files and workflow")
 
     locales = [flattened(json.loads((ROOT / "lang" / name).read_text(encoding="utf-8")))
                for name in ("cn.json", "en.json")]
